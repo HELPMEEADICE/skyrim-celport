@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.py text
+*.toml text
+*.md text
+*.cs text
+*.csv text
+*.j2 text
+LICENSE text
+NOTICE text

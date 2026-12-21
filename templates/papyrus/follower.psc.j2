@@ -1,0 +1,10 @@
+Scriptname {{script}} extends TopicInfo Hidden
+
+DialogueFollowerScript Property Controller Auto
+
+Function Fragment_0(ObjectReference akSpeakerRef)
+    Actor speaker = akSpeakerRef as Actor
+    if speaker
+        {{action}}
+    endif
+EndFunction

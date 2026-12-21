@@ -1,0 +1,25 @@
+# Resolve relative files against this file. Use private copies outside version control.
+[paths]
+blender = "private/bin/blender.exe"
+texconv = "private/bin/texconv.exe"
+ffmpeg = "private/bin/ffmpeg.exe"
+lip = "private/CK/LipGenerator.exe"
+fonix = "private/CK/FonixData.cdf"
+compiler = "private/CK/PapyrusCompiler.exe"
+includes = "private/CK/Source"
+flags = "private/CK/Source/TESV_Papyrus_Flags.flg"
+dotnet = "dotnet"
+mo2 = "private/mo2/mods"
+game = "private/Data"
+skeleton = "private/xpmse/skeleton_female.nif"
+cbbe = "private/cbbe-2.0.3"
+rig = "private/rig.blend"
+plugins = "private/plugins"
+dialogue = "examples/dialogue.example.csv"
+localization = "examples/localization.example.csv"
+audio = "private/audio"
+[freeze]
+# skeleton = "replace with local SHA256"
+[addons]
+nif = "io_scene_nifly"
+mmd = "bl_ext.user_default.mmd_tools"
