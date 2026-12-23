@@ -2,6 +2,8 @@
 
 [English](README.md) · [架构和输入约定](docs/architecture.md) · [实战避坑](docs/pitfalls-and-lessons.md) · [验收清单](docs/qa-checklist.md)
 
+[VRM Agent V14](docs/vrm-agent-v14.md)
+
 面向 Skyrim SE/AE 的配置驱动三渲二独立随从移植管线。PMX/FBX → XPMSE + CBBE 2.0.3 → ESPFE + 独立语音与口型 + 空场景回读。
 
 CelPort 把角色差异放进私有配置，复用网格、表情、音频和插件检查。0.1 版是实验性模板工具。示例无需游戏数据即可预览流程。实际构建需要准备骨架、网格标记、资源路径和插件记录，暂存结果还需验收和打包。

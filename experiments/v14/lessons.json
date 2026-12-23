@@ -1,0 +1,12 @@
+{
+ "motion":"V12 动作峰值与静态变形分开测。用 motion.pose 在最坏姿势还原边，比较最大倍率两端坐标、权重和源三角形。远端自由垂片不可被按高度分割。检查 outfit.streamers、sleeve 和 armrows。",
+ "neck":"V11/V12 分开诊断项链、布料和重复皮肤。先查源颈饰UV是否在成品中，缺件查 neck_profile.duplicate，否则按实际 y 深度和 visible 像素检查。比较四视角 IoU、delta z 方向和姿势覆盖，分区拟合 collar_surface.py。禁止整圈盲推或删皮肤。",
+ "shoulder":"V12 肩线比较用同脚本关掉fit的A姿基线。检查肩高处是否混入飘带及过大局部变形，保留原始VRM比例。",
+ "material":"V12 辅材层用与主网格一致的XY变换，检查 garment_layers.py 的UV、alpha、锚点和纹理。",
+ "foot":"V11 先查 segments.json 中 leg_seam、trim 和 grounded；同源缝线两侧必须同变换，禁止刚性鞋带动长袜。",
+ "wrist":"检查手指最后一节权重和手腕边界，饰品不可当手删除。",
+ "mesh":"检查分组、配对拓扑、权重及重复点。先找第一条异常。",
+ "build:outfit":"先看最后 traceback，检查零长度分组、索引、作用域、权重归一。改动已回滚，先read当前文件。若在原始模板上报错则修复根因。",
+ "build:testneck":"头部权重沿桥接环连续衰减，检查反转三角面积和26个接缝点。保留两个体重。",
+ "other":"依据第一条错误和最新文件缩小范围再修改。之前的失败改动不能原样重复。"
+}

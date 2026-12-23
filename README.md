@@ -2,6 +2,8 @@
 
 [简体中文](README.zh-CN.md) · [Architecture](docs/architecture.md) · [Field notes](docs/pitfalls-and-lessons.md) · [QA](docs/qa-checklist.md)
 
+[Experimental VRM agent V14](docs/vrm-agent-v14.md)
+
 Config-driven Cel-shaded Anime Follower Porting Pipeline for Skyrim SE/AE (PMX/FBX → XPMSE + CBBE 2.0.3 → ESPFE + Decoupled Voice/LIP + Blank-Scene QA)
 
 CelPort prepares local follower builds from authorized inputs. It separates reusable mesh, morph, audio and plugin checks from character-specific decisions. Version 0.1 is an experimental, template-based toolkit. The example exercises planning without game data. Real builds require a prepared rig, geometry labels, asset paths and plugin records. Output is a staging directory requiring review and packaging.
